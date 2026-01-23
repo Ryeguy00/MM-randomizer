@@ -653,3 +653,312 @@ offset_left = -2.0
 offset_top = 83.0
 offset_right = 123.0
 offset_bottom = 107.0
+
+[node name="Team3" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 136.0
+offset_right = 123.0
+offset_bottom = 160.0
+
+[node name="Team4" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 192.0
+offset_right = 123.0
+offset_bottom = 216.0
+
+[node name="Team5" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 246.0
+offset_right = 123.0
+offset_bottom = 270.0
+
+[node name="Team6" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 299.99994
+offset_right = 123.0
+offset_bottom = 323.99994
+
+[node name="Team7" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 354.9999
+offset_right = 123.0
+offset_bottom = 378.9999
+
+[node name="Team8" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 410.9999
+offset_right = 123.0
+offset_bottom = 434.9999
+
+[node name="Team9" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 464.0
+offset_right = 123.0
+offset_bottom = 488.0
+rank = 16
+
+[node name="Team10" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 520.0
+offset_right = 123.0
+offset_bottom = 544.0
+
+[node name="Team11" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 573.0
+offset_right = 123.0
+offset_bottom = 597.0
+
+[node name="Team12" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 628.99994
+offset_right = 123.0
+offset_bottom = 652.99994
+
+[node name="Team13" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 682.99994
+offset_right = 123.0
+offset_bottom = 706.99994
+
+[node name="Team14" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 736.99994
+offset_right = 123.0
+offset_bottom = 760.99994
+
+[node name="Team15" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 791.99994
+offset_right = 123.0
+offset_bottom = 815.99994
+
+[node name="Team16" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = -2.0
+offset_top = 847.99994
+offset_right = 123.0
+offset_bottom = 871.99994
+
+[node name="Team17" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 27.0
+offset_right = 1274.9999
+offset_bottom = 51.0
+rank = 16
+right_side = true
+
+[node name="Team18" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 83.0
+offset_right = 1274.9999
+offset_bottom = 107.0
+right_side = true
+
+[node name="Team19" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 136.0
+offset_right = 1274.9999
+offset_bottom = 160.0
+right_side = true
+
+[node name="Team20" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 192.0
+offset_right = 1274.9999
+offset_bottom = 216.0
+right_side = true
+
+[node name="Team21" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 246.0
+offset_right = 1274.9999
+offset_bottom = 270.0
+right_side = true
+
+[node name="Team22" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 299.99994
+offset_right = 1274.9999
+offset_bottom = 323.99994
+right_side = true
+
+[node name="Team23" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 354.9999
+offset_right = 1274.9999
+offset_bottom = 378.9999
+right_side = true
+
+[node name="Team24" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 410.9999
+offset_right = 1274.9999
+offset_bottom = 434.9999
+right_side = true
+
+[node name="Team25" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 464.0
+offset_right = 1274.9999
+offset_bottom = 488.0
+rank = 16
+right_side = true
+
+[node name="Team26" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 520.0
+offset_right = 1274.9999
+offset_bottom = 544.0
+right_side = true
+
+[node name="Team27" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 573.0
+offset_right = 1274.9999
+offset_bottom = 597.0
+right_side = true
+
+[node name="Team28" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 628.99994
+offset_right = 1274.9999
+offset_bottom = 652.99994
+right_side = true
+
+[node name="Team29" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 682.99994
+offset_right = 1274.9999
+offset_bottom = 706.99994
+right_side = true
+
+[node name="Team30" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 736.99994
+offset_right = 1274.9999
+offset_bottom = 760.99994
+right_side = true
+
+[node name="Team31" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 791.99994
+offset_right = 1274.9999
+offset_bottom = 815.99994
+right_side = true
+
+[node name="Team32" parent="Round2" instance=ExtResource("3_sugp2")]
+offset_left = 1149.9999
+offset_top = 847.99994
+offset_right = 1274.9999
+offset_bottom = 871.99994
+right_side = true
+
+[node name="Round3" type="Node2D" parent="."]
+
+[node name="Team" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 452.0
+offset_top = 224.0
+offset_right = 577.0
+offset_bottom = 248.0
+rank = 16
+
+[node name="Team2" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 452.00003
+offset_top = 334.00003
+offset_right = 577.0
+offset_bottom = 358.00003
+
+[node name="Team3" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 452.00003
+offset_top = 444.00003
+offset_right = 577.0
+offset_bottom = 468.00003
+
+[node name="Team4" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 452.0
+offset_top = 553.0
+offset_right = 577.0
+offset_bottom = 577.0
+
+[node name="Team5" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 452.00003
+offset_top = 663.0
+offset_right = 577.0
+offset_bottom = 687.0
+rank = 16
+
+[node name="Team6" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 452.0
+offset_top = 772.0
+offset_right = 577.0
+offset_bottom = 796.0
+
+[node name="Team7" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 452.0
+offset_top = 880.0
+offset_right = 577.0
+offset_bottom = 904.0
+
+[node name="Team8" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 452.0
+offset_top = 989.0
+offset_right = 577.0
+offset_bottom = 1013.0
+
+[node name="Team9" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 1345.0
+offset_top = 226.00002
+offset_right = 1470.0
+offset_bottom = 250.00002
+rank = 16
+right_side = true
+
+[node name="Team10" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 1345.0
+offset_top = 335.0
+offset_right = 1470.0
+offset_bottom = 359.0
+right_side = true
+
+[node name="Team11" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 1345.0
+offset_top = 444.0
+offset_right = 1470.0
+offset_bottom = 468.0
+right_side = true
+
+[node name="Team12" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 1345.0
+offset_top = 553.0
+offset_right = 1470.0
+offset_bottom = 577.0
+right_side = true
+
+[node name="Team13" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 1345.0
+offset_top = 663.0
+offset_right = 1470.0
+offset_bottom = 687.0
+rank = 16
+right_side = true
+
+[node name="Team14" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 1345.0
+offset_top = 772.0
+offset_right = 1470.0
+offset_bottom = 796.0
+right_side = true
+
+[node name="Team15" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 1345.0
+offset_top = 880.0
+offset_right = 1470.0
+offset_bottom = 904.0
+right_side = true
+
+[node name="Team16" parent="Round3" instance=ExtResource("3_sugp2")]
+offset_left = 1345.0
+offset_top = 990.0
+offset_right = 1470.0
+offset_bottom = 1014.0
+right_side = true
