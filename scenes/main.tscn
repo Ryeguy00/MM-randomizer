@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://bs7l0w8bi1ws0"]
+[gd_scene load_steps=5 format=3 uid="uid://bs7l0w8bi1ws0"]
 
 [ext_resource type="Script" uid="uid://dgejxc4beoh01" path="res://scripts/main.gd" id="1_0wfyh"]
 [ext_resource type="Texture2D" uid="uid://bi6aphru3t16p" path="res://assets/bracket-with-champion.webp" id="1_o5qli"]
 [ext_resource type="PackedScene" uid="uid://4gr53p1tapdp" path="res://scenes/team.tscn" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://dd81g2casypgq" path="res://scenes/bracket.tscn" id="4_jyhfs"]
 
 [node name="Main" type="Control"]
 layout_mode = 3
@@ -34,6 +35,7 @@ grow_vertical = 0
 color = Color(0.4506483, 0.4506483, 0.45064825, 1)
 
 [node name="Bracket" type="TextureRect" parent="BracketBackground"]
+visible = false
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -56,11 +58,12 @@ grow_horizontal = 2
 
 [node name="WinnerDropdown" type="OptionButton" parent="TopMenu"]
 layout_mode = 0
-offset_left = -268.0
+offset_left = -502.0
 offset_top = 50.0
-offset_right = -109.0
+offset_right = -226.0
 offset_bottom = 108.0
 theme_override_font_sizes/font_size = 30
+selected = 0
 item_count = 3
 popup/item_0/text = "Random"
 popup/item_0/id = 0
@@ -71,23 +74,33 @@ popup/item_2/id = 2
 
 [node name="DropdownLabel" type="Label" parent="TopMenu"]
 layout_mode = 0
-offset_left = -609.0
+offset_left = -843.0
 offset_top = 58.0
-offset_right = -284.0
+offset_right = -518.0
 offset_bottom = 103.0
 theme_override_font_sizes/font_size = 32
 text = "Choose Final Winner:"
 
 [node name="RandomizeButton" type="Button" parent="TopMenu"]
 layout_mode = 0
-offset_left = 152.0
+offset_left = -82.0
 offset_top = 54.0
-offset_right = 355.0
+offset_right = 121.0
 offset_bottom = 107.0
 theme_override_font_sizes/font_size = 32
 text = "Randomize"
 
+[node name="SaveButton" type="Button" parent="TopMenu"]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 54.0
+offset_right = 521.0
+offset_bottom = 107.0
+theme_override_font_sizes/font_size = 32
+text = "Save Image"
+
 [node name="Round1" type="Node2D" parent="."]
+visible = false
 position = Vector2(192, 182)
 
 [node name="Team" parent="Round1" instance=ExtResource("3_sugp2")]
@@ -639,6 +652,7 @@ rank = 15
 right_side = true
 
 [node name="Round2" type="Node2D" parent="."]
+visible = false
 position = Vector2(325, 170)
 
 [node name="Team" parent="Round2" instance=ExtResource("3_sugp2")]
@@ -854,6 +868,7 @@ offset_bottom = 871.99994
 right_side = true
 
 [node name="Round3" type="Node2D" parent="."]
+visible = false
 
 [node name="Team" parent="Round3" instance=ExtResource("3_sugp2")]
 offset_left = 452.0
@@ -962,3 +977,28 @@ offset_top = 990.0
 offset_right = 1470.0
 offset_bottom = 1014.0
 right_side = true
+
+[node name="FileDialog" type="FileDialog" parent="."]
+oversampling_override = 1.0
+initial_position = 1
+access = 2
+filters = PackedStringArray("*.png")
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="."]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 155.0
+offset_right = 2052.0
+offset_bottom = 1235.0
+scale = Vector2(0.86, 0.86)
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer"]
+handle_input_locally = false
+size = Vector2i(1920, 1080)
+render_target_update_mode = 4
+
+[node name="BracketBackground" parent="SubViewportContainer/SubViewport" instance=ExtResource("4_jyhfs")]
+
+[connection signal="pressed" from="TopMenu/RandomizeButton" to="." method="_on_randomize_button_pressed"]
+[connection signal="pressed" from="TopMenu/SaveButton" to="." method="_on_save_button_pressed"]
+[connection signal="file_selected" from="FileDialog" to="." method="_on_file_dialog_file_selected"]

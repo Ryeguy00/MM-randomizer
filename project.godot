@@ -13,7 +13,7 @@ config_version=5
 config/name="March Madness Randomizer"
 run/main_scene="uid://bs7l0w8bi1ws0"
 config/features=PackedStringArray("4.5", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://dsk70u18jg127"
 
 [display]
 

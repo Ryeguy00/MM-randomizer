@@ -39,20 +39,22 @@ func _set_rank_labels():
 		rank_right.text = str(rank)
 
 func _show_rank_on_correct_side():
-	if not hide_rank:
-		if right_side:
-			rank_left.hide()
-			rank_right.show()
-			team_name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
-		else:
-			rank_left.show()
-			rank_right.hide()
-			team_name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+	if rank_left != null and rank_right != null and team_name_label != null:
+		if not hide_rank:
+			if right_side:
+				rank_left.hide()
+				rank_right.show()
+				team_name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+			else:
+				rank_left.show()
+				rank_right.hide()
+				team_name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
 
 func _show_or_hide_ranks():
 	if hide_rank:
-		rank_left.hide()
-		rank_right.hide()
-		team_name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		if rank_left != null and rank_right != null and team_name_label != null:
+			rank_left.hide()
+			rank_right.hide()
+			team_name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	else:
 		_show_rank_on_correct_side()
