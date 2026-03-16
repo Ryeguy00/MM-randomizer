@@ -5,10 +5,17 @@ extends Control
 @onready var bracket: ColorRect = $SubViewportContainer/SubViewport/BracketBackground
 @onready var winner_dropdown: OptionButton = $TopMenu/WinnerDropdown
 
+func _ready() -> void:
+	winner_dropdown.clear()
+	winner_dropdown.add_item("Random", 0)
+	
+	for i in range(64):
+		winner_dropdown.add_item(bracket.all_team_names[i], i+1)
 
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("ui_cancel"):
 		get_tree().quit()
+	pass
 
 
 func _on_save_button_pressed() -> void:
